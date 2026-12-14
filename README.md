@@ -1,2 +1,1 @@
-# chatgpt-reviews-analysis
-Sentiment analysis of ChatGPT user reviews using Python, covering EDA, VADER sentiment, common complaints and monthly trends.
+Place `chatgpt_reviews.csv` here. Columns: Review Id, Review, Ratings, Review Date. The file is not included.

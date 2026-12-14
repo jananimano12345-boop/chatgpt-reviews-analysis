@@ -20,9 +20,9 @@
 | ⚠️ Errors / app not working | 16.0% of negative reviews |
 | ❌ Wrong answers | 11.0% of negative reviews |
 
-![Sentiment distribution](images/03_sentiment_distribution.png)
+![Sentiment distribution](03_sentiment_distribution.png)
 
-![Problem categories](images/07_problem_categories.png)
+![Problem categories](07_problem_categories.png)
 
 ## 📁 Project Structure
 - 📓 `notebooks/` – analysis notebook
